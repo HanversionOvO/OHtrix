@@ -1,0 +1,6 @@
+{
+  "name": "ohtrix-engine-test",
+  "version": "1.0.0",
+  "description": "In-app test: load aria2_engine.node, start in-process aria2 RPC, call aria2.getVersion",
+  "main": "main.js"
+}

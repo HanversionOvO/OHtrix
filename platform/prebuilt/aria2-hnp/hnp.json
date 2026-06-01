@@ -1,0 +1,13 @@
+{
+  "type": "hnp-config",
+  "name": "aria2",
+  "version": "1.37.0",
+  "install": {
+    "links": [
+      {
+        "source": "./aria2c",
+        "target": "aria2c"
+      }
+    ]
+  }
+}

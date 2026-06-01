@@ -1,0 +1,60 @@
+{
+  "app": {
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.5(17)",
+        "compatibleSdkVersionStage": "release",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "nativeLib": {
+            "collectAllLibs": true
+          }
+        },
+        "targetSdkVersion": "6.1.0(23)"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ],
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\hanve\\.ohos\\config\\default_platform_lTmqXX2Pph7jt4xedyOWbjKXCwr5EmYKun6j5EJ0nPQ=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B86D04B4FF8C1C5133FC25B6619D21E589E786510FC6EDA6C0BA4E2373EF187222652805BD7CE63",
+          "profile": "C:\\Users\\hanve\\.ohos\\config\\default_platform_lTmqXX2Pph7jt4xedyOWbjKXCwr5EmYKun6j5EJ0nPQ=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\hanve\\.ohos\\config\\default_platform_lTmqXX2Pph7jt4xedyOWbjKXCwr5EmYKun6j5EJ0nPQ=.p12",
+          "storePassword": "0000001B1E61FEB8288A7BE10C2A3AB095373A45CCA8E2C5AEB0406EBBC15A12BB993FFD50403103D91CF6"
+        }
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "electron",
+      "srcPath": "./electron",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "web_engine",
+      "srcPath": "./web_engine"
+    }
+  ]
+}

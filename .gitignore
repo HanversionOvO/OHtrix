@@ -1,0 +1,32 @@
+!.gitkeep
+.DS_Store
+.env
+.idea/
+.vs/
+.vscode/
+*.log
+node_modules/
+oh_modules/
+thumbs.db
+
+# npm package
+.npmrc
+npm-debug.log.*
+
+# Eslint Cache
+.eslintcache*
+
+# electron builder
+*.provisionprofile
+build/*.plist
+dist/electron/*
+dist/web/*
+
+# release
+release/*
+
+# HarmonyOS / DevEco generated files
+platform/.hvigor/
+platform/oh_modules/
+platform/*/oh_modules/
+platform/*/build/
